@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "grok": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "grok_cli_mcp"],
+      "env": {
+        "GROK_API_KEY": "${GROK_API_KEY}"
+      }
+    }
+  }
+}
